@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>
+        first web page
+    </title>
+</head>
+<style>
+    h1 {
+        text-align: center;
+        color: blue;
+    }
+    
+    h2 {
+        float: right;
+        width: 80%;
+        color: blue;
+    }
+    
+    ul {
+        float: right;
+        width: 80%;
+    }
+    
+    h3 {
+        float: right;
+        width: 80%;
+        color: blue;
+    }
+    
+    .one {
+        border: 1px solid;
+        border-color: black;
+        padding: 15px;
+        overflow: auto;
+    }
+    
+    h1,
+    h2,
+    h3 {
+        margin: 5px 0;
+    }
+    
+    ul {
+        margin: 5px 0;
+        padding-left: 20px;
+    }
+    
+    img {
+        display: block;
+        margin: 5px 0;
+    }
+    
+    .two {
+        border: 1px solid;
+        border-color: black;
+        padding: 15px;
+        overflow: auto;
+        text-align: center;
+    }
+    
+    .three {
+        margin-bottom: 15px;
+    }
+    
+    .four {
+        border: 1px solid;
+        border-color: black;
+        padding: 15px;
+        overflow: auto;
+        text-align: center;
+    }
+    
+    .five {
+        margin-bottom: 15px;
+    }
+    
+    .b {
+        background-color: blue;
+        color: white;
+    }
+    
+    .l {
+        background-color: blue;
+        color: white;
+    }
+    
+    .a {
+        color: blue;
+    }
+    
+    .we {
+        color: blue;
+    }
+</style>
+
+<body>
+    <div class="one">
+        <h1>My Profile</h1>
+        <hr>
+        <h2>About Me</h2>
+        <ul>
+            <li>I am Learning Html</li>
+        </ul>
+        <img src="ramudu signature pdf.jpeg" alt="Image" width="100" height="100">
+        <h3>Skills</h3>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>python</li>
+        </ul>
+        <h3>contact:<small>example@email.com</small></h3>
+
+    </div>
+    </br>
+    <div class="two">
+        <h1 class="we">Login Page</h1>
+        <hr>
+        <div class="three">
+            <label for="username">username:</label>
+            <input type="text" id="username" placeholder="enter your name" />
+            </br>
+        </div>
+        <div class="three">
+            <label for="password">password:</label>
+            <input type="text" id="password" placeholder="enter your password" />
+            </br>
+        </div>
+        <button class="b">Login</button></br>
+        <p class="a">forgot password?</p>
+    </div>
+    </br>
+    <div class="four">
+        <h1>Student Registration</h1>
+        <hr>
+        <div class="five">
+            <label>Name:</label>
+            <input type="text" id="Name" placeholder="enter your name">
+            </br>
+        </div>
+        <div class="five">
+            <label>Email:</label>
+            <input type="email" id="email" placeholder="enter your email">
+        </div>
+        <div class="five">
+            <label for="phone">Phone:</label>
+            <input type="radio" id="phone" name="phone" value="male">male
+            <input type="radio" id="phone" name="phone" value="female">female
+            </br>
+        </div>
+        <div class="five">
+            <label>Course:</label>
+            <select class="dropdown">
+            <option value="c">C</option>
+            <option value="c++">c+++</option>
+            <option value="java">Java</option>
+            <option value="python">python</option>
+
+        </select>
+        </div>
+        <button class="l">submit</button>
+    </div>
+    <hr>
+    </div>
+</body>
+
+</html>
